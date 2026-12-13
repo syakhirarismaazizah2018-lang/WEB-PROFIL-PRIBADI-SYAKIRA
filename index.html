@@ -7,7 +7,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+    <script>
+        function addDarkmodeWidget() {
+            new Darkmode().showWidget();
+        }
+        window.addEventListener('load', addDarkmodeWidget);
+    </script>
 </head>
+<meta name="viewport" content="widht=device-widht, initial-scale=1.0">
 <style>
     body {
         margin: 0 auto;
@@ -20,12 +31,14 @@
         background-color: white;
     }
 
-    @media only screen and (max-widht: 768px) {
+    @media only screen and (max-width: 768px) {
         body {
             width: 100%;
             padding: 0 10px;
             font-size: 10pt;
         }
+    }
+    }
     }
 
     @media only screen and (max-width: 576px) {
@@ -74,36 +87,45 @@
         box-sizing: border-box;
         float: left;
         min-height: 500px;
+        border-radius: 10px;
+        margin-bottom: 20px;
     }
 
     .samping .profil {
-        width: 70%;
-        border-radius: 25px;
-        border-radius: 25%;
+        width: 50%;
+        height: 150px;
+        border-radius: 50%;
         object-fit: cover;
         display: block;
-        margin: auto;
+        margin: 15px auto;
     }
 
     .samping h3 {
-        width: 30%;
-        background-color: rgb(23, 23, 70);
-        padding: 20px;
-        box-sizing: border-box;
-
+        background-color: rgb(34, 34, 90);
+        padding: 15px;
+        text-align: center;
+        border-radius: 8px;
     }
 
     .tengah {
-        width: 70%;
+        width: 68%;
         background-color: rgb(23, 23, 70);
-        padding: 20px;
+        padding: 25px;
         box-sizing: border-box;
-        float: left;
+        float: right;
         min-height: 500px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .tengah h3 {
+        background-color: rgb(34, 34, 90);
+        padding: 15px;
+        border-radius: 8px;
     }
 
     .kaki {
-        background-color: rgb(19, 19, 62);
+        background-color: rgb(34, 34, 90);
         text-align: center;
         padding: 25px;
         clear: both;
@@ -125,7 +147,7 @@
         </ul>
     </div>
 
-    <div class="samping">
+    <div data-aos="zoom-in-down" class="samping">
         <h3>Tentang Penulis</h3>
         <img src="foto profil.jpeg" class="profil">
         <p>Haiiiii!! kenalin aku Syakira aku salah satu mahasiswa semester 3 dari
@@ -135,7 +157,7 @@
         </p>
     </div>
 
-    <div class="tengah">
+    <div data-aos="zoom-in-down" class="tengah">
         <h3>Konten</h3>
         <p> TINGKATAN PENDIDIKAN
         </p>
@@ -169,6 +191,12 @@
         <p> TERIMAKASIH SUDAH MAMPIR DI WEBSITE AKU YAA!!!
         </p>
     </div>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
 </body>
 
 </html>
